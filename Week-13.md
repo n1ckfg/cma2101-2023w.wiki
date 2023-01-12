@@ -1,4 +1,5 @@
 * [CMA Paperspace info](https://fox-gieg.com/cma2101/files/CMA_Paperspace_Info.pdf)
 * [Parsec screenshare](https://parsec.app)
+* [Resilio Sync version for Window Server](https://forum.resilio.com/topic/71647-latest-desktop-build-264/)
 * [OCAD WebXR demo](https://ocadu-web-xr.glitch.me/)
 * [Artificial Museum](https://artificialmuseum.com/)
