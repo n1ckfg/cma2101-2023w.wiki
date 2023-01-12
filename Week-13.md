@@ -1,1 +1,2 @@
-[CMA Paperspace Info](https://fox-gieg.com/cma2101/files/CMA_Paperspace_Info.pdf)
+[CMA Paperspace info](https://fox-gieg.com/cma2101/files/CMA_Paperspace_Info.pdf)
+[OCAD WebXR demo](https://ocadu-web-xr.glitch.me/)
