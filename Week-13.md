@@ -1,1 +1,1 @@
-[CMA PaperSpace Info](https://fox-gieg.com/cma2101/files/CMA_PaperSpace_Info.pdf)
+[CMA Paperspace Info](https://fox-gieg.com/cma2101/files/CMA_Paperspace_Info.pdf)
