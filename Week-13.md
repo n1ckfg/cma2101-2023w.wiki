@@ -5,5 +5,6 @@ wmmsi@yorku.ca
 </pre>
 * [Parsec screenshare](https://parsec.app)
 * [Resilio Sync version for Window Server](https://forum.resilio.com/topic/71647-latest-desktop-build-264/)
+* [A-Frame AR example](https://cma-aframe.glitch.me/)
 * [OCAD WebXR demo](https://ocadu-web-xr.glitch.me/)
 * [Artificial Museum](https://artificialmuseum.com/)
