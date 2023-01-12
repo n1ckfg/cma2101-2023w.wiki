@@ -8,3 +8,4 @@ wmmsi@yorku.ca
 * [A-Frame AR example](https://cma-aframe.glitch.me/)
 * [OCAD WebXR demo](https://ocadu-web-xr.glitch.me/)
 * [Artificial Museum](https://artificialmuseum.com/)
+* [Mozilla WebXR Viewer](https://labs.mozilla.org/projects/webxr-viewer/)
