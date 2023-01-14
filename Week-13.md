@@ -7,6 +7,7 @@ wmmsi@yorku.ca
 * [Resilio Sync version for Window Server](https://forum.resilio.com/topic/71647-latest-desktop-build-264/)
 * [A-Frame AR example](https://cma-aframe.glitch.me/)
 * [A-Frame AR project](https://glitch.com/edit/#!/cma-aframe)
+* [A-Frame Inspector](https://aframe.io/docs/1.4.0/introduction/visual-inspector-and-dev-tools.html)
 * [OCAD WebXR demo](https://ocadu-web-xr.glitch.me/)
 * [Artificial Museum](https://artificialmuseum.com/)
 * [Mozilla WebXR Viewer](https://labs.mozilla.org/projects/webxr-viewer/)
