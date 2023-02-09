@@ -1,1 +1,3 @@
-https://www.construct.net
+* https://www.construct.net
+* (Ar.js marker creator)[https://jeromeetienne.github.io/AR.js/three.js/examples/marker-training/examples/generator.html]
+* Marker example: https://glitch.com/~cma-arjs
