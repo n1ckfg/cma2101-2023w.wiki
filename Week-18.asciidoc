@@ -1,3 +1,4 @@
-(Note: the marker creator is just confusingly named "NFT")
+* (Note: the marker creator is just confusingly named "NFT")
 * https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers/
 * https://carnaux.github.io/NFT-Marker-Creator/
+* https://www.blackmagicdesign.com/ca/products/fusion/compare
