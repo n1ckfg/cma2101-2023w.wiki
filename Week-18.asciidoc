@@ -1,0 +1,3 @@
+(Note: the marker creator is just confusingly named "NFT")
+* https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers/
+* https://carnaux.github.io/NFT-Marker-Creator/
