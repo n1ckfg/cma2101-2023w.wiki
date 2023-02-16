@@ -1,4 +1,5 @@
-* (Note: the marker creator is just confusingly named "NFT")
+* (Note: the marker creator web app is just confusingly named "NFT")
 * https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers/
 * https://carnaux.github.io/NFT-Marker-Creator/
+* https://ar-js-org.github.io/AR.js-Docs/image-tracking/
 * https://www.blackmagicdesign.com/ca/products/fusion/compare
