@@ -1,1 +1,1 @@
-[A-Frame colour management](https://github.com/aframevr/aframe/blob/master/docs/components/renderer.md)
+* [A-Frame colour management](https://github.com/aframevr/aframe/blob/master/docs/components/renderer.md)
