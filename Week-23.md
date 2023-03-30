@@ -1,1 +1,1 @@
-(Blender realtime compositor update)[https://www.blender.org/download/]
+[Blender realtime compositor update](https://www.blender.org/download/)
